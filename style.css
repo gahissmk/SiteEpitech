@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}
+
+
+
+/* flex */
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.space-around {
+    justify-content: space-around;
+}
+
+
+
+.justify-center {
+    justify-content: center;
+}
+
+
+/* alignement  */
+
+.align-center {
+    align-items: center;
+}
+
+.align-end {
+    align-items: end;
+}
+
+/* Gap */
+
+.gap-25 {
+    gap: 25px;
+}
+
+/* largeur */
+
+.w-100 {
+    width: 100%;
+}
+.w-125 {
+    width: 125%;
+}
+
+.w-48 {
+    width: 48%;
+}
+
+.w-33 {
+    width: 33%;
+}
+
+.w-22 {
+    width: 9%;
+}
+
+.w-25 {
+    width: 25%;
+}
+
+.w-75 {
+    width: 80%;
+}
+
+.w-30 {
+    width: 30%;
+}
+
+
+
+.container-1000 {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+}
+
+
+
+.bg-hero {
+    background-image: url(asset/capturestade.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+
+
+.marge-top-50 {
+    margin-top: 50px;
+}
+
+
+
+a {
+    text-decoration: none;
+}
+
+
+
+
+.text-hero {
+    font-size: 55px;
+    font-family: 'Bangers', cursive;
+}
+
+.text-color-hero {
+    color:  #000000;
+}
+
+.position-header {
+    position: fixed;
+    width: 100%;
+
+    border-radius: 0 0 10px 10px;
+}
+
+header{
+    padding:  0 60px;
+    border-radius: 20px;
+    position: fixed;
+    width : 100%;
+    max-width: 1000px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: .3s ease;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.textcolor {
+    color: rgb(0, 0, 0);
+}
+
+.border-color {
+    border-color: #996830;
+}
+/* header */
+
+.header {
+    position: fixed;
+    top: 10px;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 15px 50px;
+    z-index: 1000;
+}
+
+.header a {
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header a:hover {
+    color: #f1c40f;
+}
+
+/* hero */
+
+.hero-content h1 {
+    font-size: 60px;
+    color: rgb(255, 255, 255);
+}
+
+.hero-content p {
+    color: white;
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #f1c40f;
+    color: black;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* classement */
+
+.classement {
+    padding: 100px 20px;
+}
+
+.card {
+    width: 18%;
+    background: #111;
+    color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin-top: 10px;
+    color: #f1c40f;
+}
+
+.card p {
+    padding: 10px;
+    font-size: 14px;
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* footer */
+
+.footer {
+    background: black;
+    color: white;
+    padding: 30px;
+}
+
+.fond-section {
+    background-image: url(asset/dramatic-sky-over-dark-horizon-ominous-thunderstorm-brewing-outdoors-generated-by-ai-photo.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
